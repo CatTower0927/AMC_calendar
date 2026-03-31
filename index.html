@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>동아리 일정</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📅 동아리 일정</h1>
+
+  <div class="calendar">
+    <div class="header">
+      <button onclick="prevMonth()">◀</button>
+      <h2 id="monthYear"></h2>
+      <button onclick="nextMonth()">▶</button>
+    </div>
+
+    <div class="weekdays">
+      <div>일</div><div>월</div><div>화</div>
+      <div>수</div><div>목</div><div>금</div><div>토</div>
+    </div>
+
+    <div id="dates" class="dates"></div>
+  </div>
+</div>
+
+<!-- 모달 -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <h3 id="selectedDate"></h3>
+    <input id="eventInput" placeholder="일정 입력">
+    <button onclick="saveEvent()">저장</button>
+    <button onclick="closeModal()">닫기</button>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
